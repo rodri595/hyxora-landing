@@ -3,6 +3,14 @@
 // the same in every timezone.
 export const NEWSLETTER_ISSUES = [
   {
+    id: "2026-11-20",
+    date: "2026-11-20",
+    title: "Diario del Nobanco · Nº 4",
+    summary:
+      "Un año de Hyxora Finance en el Registro, la app en la recta final con Apple y HYXkarma ya activo, un nuevo WhatsApp para dudas personales, HYXplore sobre fiscalidad cripto, el evento de Fuengirola, el reembolso en ORO ya ingresado, un mes Premium gratis para nuevos usuarios y por qué activar PIN y verificación en 2 pasos.",
+    href: "/newsletter/2026-11-20.pdf",
+  },
+  {
     id: "2026-11-13",
     date: "2026-11-13",
     title: "Diario del Nobanco · Nº 3",
