@@ -3,6 +3,14 @@
 // the same in every timezone.
 export const NEWSLETTER_ISSUES = [
   {
+    id: "2026-11-27",
+    date: "2026-11-27",
+    title: "Diario del Nobanco · Nº 5",
+    summary:
+      "Apple Pay y los últimos pasos para la App Store, Hyxora In los seguros en marcha, HYXplore vuelve a los orígenes del nobanco con Daniel Extremera, nuevo podcast sobre comunidad, aviso a las cuentas suspendidas, tutorial de verificación en 2 pasos, consulta de referidos en HYXkarma y el evento de presentación del 9 de diciembre.",
+    href: "/newsletter/2026-11-27.pdf",
+  },
+  {
     id: "2026-11-20",
     date: "2026-11-20",
     title: "Diario del Nobanco · Nº 4",
