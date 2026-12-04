@@ -3,6 +3,14 @@
 // the same in every timezone.
 export const NEWSLETTER_ISSUES = [
   {
+    id: "2026-12-04",
+    date: "2026-12-04",
+    title: "Diario del Nobanco · Nº 6",
+    summary:
+      "Bitcoin en mínimos de dos años y qué está moviendo el mercado, la app ya presentada a Apple, los seguros de Hyxora In en marcha, segunda ronda de reuniones con los NFT Founders, HYXplore sobre fiscalidad con Miguel Ángel Sepúlveda, «La primera noche del nobanco» el 9 de diciembre en Madrid, podcast con Irene Cruz y un nuevo ingreso en ORO de «Tu fidelidad es ORO».",
+    href: "/newsletter/2026-12-04.pdf",
+  },
+  {
     id: "2026-11-27",
     date: "2026-11-27",
     title: "Diario del Nobanco · Nº 5",
